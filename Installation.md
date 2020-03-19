@@ -1,6 +1,6 @@
 ### Quick Installation
 
-Soon, the extension would be available on [Chrome Webstore](https://chrome.google.com/webstore/category/extensions) to download.
+The extension is available on [Chrome Webstore](https://chrome.google.com/webstore/detail/uims-assistant/fpegbdpjlgmlbjphonekhfomopigahfb) for download.
 
 ### Manual Installation
 
